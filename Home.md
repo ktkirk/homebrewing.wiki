@@ -1,7 +1,7 @@
 Welcome to the homebrewing wiki!
 
-* [Beers]
-* [Meads]
-* [Ciders]
+* [[Beers|beers]]
+* [[Meads|meads]]
+* [[Ciders|ciders]]
 
 
