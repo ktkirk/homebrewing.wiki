@@ -8,7 +8,7 @@
 * 1 tsp Lalvin 71B-1122 Narbonne Yeast strain, rehydrated according to package instructions 
 * After fermentation 1 can frozen [[Apple Cherry Concentrate|http://goo.gl/E3YAA9]] to back sweeten 
 
-Note: had to add more yeast next day to get fermentation to start
+Note: I had to add more yeast next day to get fermentation to start
 
 ### SPECIFICATIONS
 ABV: ~16 %
