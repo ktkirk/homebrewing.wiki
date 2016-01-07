@@ -1,7 +1,7 @@
 ## Cherry Mead (Viking Blood) 
 
 ### INGREDIENTS For 1 gallon 
-* 1 gallon of Cherry Juicy Juice
+* 1 gallon of [[Cherry Juicy Juice|http://goo.gl/IiqIpe]]
 * 3 pounds medium-bodied honey
 * 1 pounds frozen cherries (pitted and thawed)
 * 1/4 tsp yeast nutrient
