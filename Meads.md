@@ -1,2 +1,2 @@
 ### Meads
-* [[Cherry|cherry]]
+* [[Cherry|cherry_mead]]
