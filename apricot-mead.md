@@ -9,4 +9,6 @@
 * 1 tsp Beard Yeast  
 
 #### SPECIFICATIONS
-ABV: ~14.5 %
+* Original Gravity: 1.106
+* Final Gravity: 1.026
+* ABV: ~10.5 %
