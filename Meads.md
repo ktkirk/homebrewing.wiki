@@ -1,3 +1,3 @@
 ### Meads Recipes
-* [[Apricot Vanilla|apricot mead]]
+* [[Apricot Vanilla|Apricot Mead]]
 * [[Cherry|cherry_mead]]
